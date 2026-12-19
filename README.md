@@ -6,6 +6,8 @@
 
 Before your message reaches an expensive model, nudgeist asks a fast, low-cost one if the task really needs it and suggests a lighter model for that turn. You decide.
 
+Listed in the official Claude plugin directory as a [commands edition](#install).
+
 ```
 ❯ fix the typo in README: recieve
 
@@ -27,7 +29,13 @@ In Claude Code:
 
 It needs Node.js 18 or later: the hooks run with `node`.
 
-**Two editions.** This repository is the full edition, with the hooks that look at each message before it's sent. Anthropic's plugin directory accepts background hooks only from Verified organizations, so the edition submitted there carries only the five commands, with no hooks and no code. [Its README](https://github.com/nudgeist/nudgeist/tree/directory#readme) has the details.
+**Two editions.** This repository is the full edition, with the hooks that look at each message before it's sent. Anthropic's plugin directory accepts background hooks only from Verified organizations, so the edition listed there carries only the five commands, with no hooks and no code. To install that one:
+
+```
+claude plugin install nudgeist@anthropic-plugin-directory
+```
+
+Install one edition, not both: they share the same command names. [The commands edition's README](https://github.com/nudgeist/nudgeist/tree/directory#readme) has the details.
 
 ## How it decides
 
